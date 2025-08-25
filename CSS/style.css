@@ -1,0 +1,635 @@
+/* ****Start Global Section *****/
+a {
+  text-decoration: none !important;
+  color: inherit;
+}
+:root {
+  scroll-behavior: smooth;
+  --card-col: #5b5b5b;
+  --form-col: #f1f1f1;
+}
+.bg-gray {
+  background-color: var(--card-col);
+}
+.bg-form {
+  background-color: var(--form-col);
+}
+ul {
+  list-style: none;
+  font-family: Poppins;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  /* font-family: "Montserrat", sans-serif; */
+  font-family: "Montserrat", sans-serif;
+  color: #222222 !important;
+}
+body {
+  font-family: Poppins;
+  color: #343434;
+  font-weight: 400;
+}
+.w10 {
+  width: 100px !important;
+}
+@font-face {
+  font-family: Poppins;
+  src: url(../CustomFonts/Poppins/Poppins-Medium.ttf);
+}
+@font-face {
+  font-family: Poppins-SemiBold;
+  src: url(../CustomFonts/Poppins/Poppins-SemiBold.ttf);
+}
+@font-face {
+  font-family: Poppins-Bold;
+  src: url(../CustomFonts/Poppins/Poppins-Bold.ttf);
+}
+@font-face {
+  font-family: Montserrat-Bold;
+  src: url(../CustomFonts/Montserrat/Montserrat-Bold.ttf);
+}
+@font-face {
+  font-family: Montserrat-ExtraBold;
+  src: url(../CustomFonts/Montserrat/Montserrat-ExtraBold.ttf);
+}
+@font-face {
+  font-family: Montserrat-Thin;
+  src: url(../CustomFonts/Montserrat/Montserrat-Thin.ttf);
+}
+
+.myp {
+  max-width: 80%;
+}
+.main-title h2 {
+  font-family: Montserrat-ExtraBold;
+  font-size: 50px;
+  position: relative;
+  display: inline-block;
+  z-index: 4;
+}
+
+/* !Dotted line under the title */
+.main-title h2::after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+/* !=====================/*
+
+/***** End Global Section *****/
+
+/*****? Start Navbar Section *****/
+.my-nav .logo {
+  font-family: Montserrat-Bold;
+}
+.my-nav .nav-link {
+  position: relative;
+}
+
+.my-nav .nav-link.active {
+  position: relative;
+}
+
+nav .navbar-brand {
+  font-family: montserrat;
+  font-size: 1.125rem !important;
+  font-weight: 800;
+  color: white !important;
+}
+.my-nav .nav-link {
+  font-size: 0.875rem;
+  font-weight: 400 !important;
+  color: white !important;
+}
+/***** Hover & after, before *****/
+.my-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  bottom: 0;
+  left: 0;
+  transition: width 0.3s ease-in-out;
+}
+.my-nav .nav-link:hover::after {
+  width: 100%;
+  position: absolute;
+}
+.my-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  bottom: 0;
+  left: 0;
+}
+
+/***** End Hover & after, before *****/
+
+/* ======================= */
+
+/*****? End  Navbar Section *****/
+
+/***** Start Header Section *****/
+#home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(../images/header/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+#home h5 {
+  font-size: 3.125rem;
+  font-weight: 800;
+}
+#home h1 {
+  font-size: 4rem;
+  font-family: Montserrat-Thin;
+}
+#home span {
+  font-family: Montserrat-Bold;
+  color: #fff;
+  font-size: 3.75rem;
+  position: relative;
+}
+#home span::after {
+  content: "";
+  animation: typing 8s steps(5) infinite normal;
+}
+@keyframes typing {
+  /* Developer (0% - 30%) */
+  0% {
+    content: "|";
+  }
+  3% {
+    content: "D|";
+  }
+  6% {
+    content: "De|";
+  }
+  9% {
+    content: "Dev|";
+  }
+  12% {
+    content: "Deve|";
+  }
+  15% {
+    content: "Devel|";
+  }
+  18% {
+    content: "Develo|";
+  }
+  21% {
+    content: "Develop|";
+  }
+  24% {
+    content: "Develope|";
+  }
+  27% {
+    content: "Developer|";
+  }
+  30% {
+    content: "Developer|";
+  }
+  33% {
+    content: "Develope|";
+  }
+  36% {
+    content: "Develop|";
+  }
+  39% {
+    content: "Develo|";
+  }
+  42% {
+    content: "Devel|";
+  }
+  45% {
+    content: "Deve|";
+  }
+  48% {
+    content: "Dev|";
+  }
+  51% {
+    content: "De|";
+  }
+  54% {
+    content: "D|";
+  }
+  57% {
+    content: "|";
+  }
+
+  /* Designer (57% - 77%) */
+  60% {
+    content: "D|";
+  }
+  62% {
+    content: "De|";
+  }
+  64% {
+    content: "Des|";
+  }
+  66% {
+    content: "Desi|";
+  }
+  68% {
+    content: "Desig|";
+  }
+  70% {
+    content: "Design|";
+  }
+  72% {
+    content: "Designe|";
+  }
+  74% {
+    content: "Designer|";
+  }
+  76% {
+    content: "Designer|";
+  }
+  78% {
+    content: "Designe|";
+  }
+  80% {
+    content: "Design|";
+  }
+  82% {
+    content: "Desig|";
+  }
+  84% {
+    content: "Desi|";
+  }
+  86% {
+    content: "Des|";
+  }
+  88% {
+    content: "De|";
+  }
+  90% {
+    content: "D|";
+  }
+  92% {
+    content: "|";
+  }
+
+  /* Larry Daniels (92% - 100%) */
+  93% {
+    content: "L|";
+  }
+  94% {
+    content: "La|";
+  }
+  95% {
+    content: "Lar|";
+  }
+  96% {
+    content: "Larr|";
+  }
+  97% {
+    content: "Larry|";
+  }
+  98% {
+    content: "Larry D|";
+  }
+  99% {
+    content: "Larry Da|";
+  }
+  100% {
+    content: "Larry Daniels|";
+  }
+}
+
+/***** End  Header Section *****/
+
+/*****! Start Section About *****/
+
+.about .about-img {
+  position: relative;
+}
+.about-img::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: -50px;
+  z-index: -1;
+}
+.about-img::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -20px;
+  left: -50px;
+  z-index: -1;
+}
+.about h2 {
+  font-size: 1.875rem;
+  font-weight: 900 !important;
+  font-family: Montserrat-Bold;
+}
+.about span {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.about span.subtitle {
+  letter-spacing: 2px;
+}
+.about p {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 20px;
+}
+.about p span {
+  font-size: 20px;
+  font-family: Poppins-SemiBold;
+  color: #748182;
+}
+
+.about .about-btn .activee {
+  background-color: black;
+  color: #eee;
+}
+/************* Hover section   *****************/
+.about .about-btn .activee:hover {
+  background-color: white !important;
+  color: #000 !important;
+}
+/************* end Hover section   ****************/
+/*****! End Section About *****/
+
+/*****~ Start Services Section *****/
+
+.services {
+  background-color: #f7f7f7;
+}
+
+.services .services-icon {
+  font-size: 2.5rem;
+  color: #4f4d4d;
+}
+.service-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease-in;
+}
+.services-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #f4f4f4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.services-icon i {
+  color: #000;
+  font-size: 24px;
+}
+.services .service-card h5 {
+  font-weight: 700;
+  font-family: Montserrat-ExtraBold;
+  font-size: 1.25rem;
+}
+.services .service-card p {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+/*! Hover Section */
+.service-card:hover .services-icon {
+  background-color: black;
+  transition: all 0.3s ease-in;
+}
+.service-card:hover i {
+  color: #fff;
+  transition: all 0.3s ease-in;
+}
+/*~!Hover Section */
+
+/*****~ End Services Section *****/
+
+/*****? Start Works Section *****/
+
+.portfolio .my-tabs .nav-link {
+  font-size: 0.875rem;
+  font-family: Poppins-Bold;
+  color: #000 !important;
+  padding: 10px 10px;
+}
+.portfolio-image {
+  position: relative;
+  overflow: hidden;
+}
+.portfolio-content {
+  border: 3px solid white;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  background-color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+.portfolio-content .content {
+  color: #fff;
+  transform: translateY(20px);
+  transition: transform 0.5s ease-in-out;
+}
+/*~ Hover Section */
+.portfolio-item:hover .portfolio-content {
+  opacity: 1;
+}
+.portfolio-item:hover .portfolio-content .content {
+  transform: translateY(0);
+}
+/*~ End Hover */
+
+.portfolio-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.portfolio .portfolio-icons i:hover {
+  background-color: white !important;
+  color: #000 !important;
+  transition: all 0.3s ease-in;
+}
+.portfolio-icons i {
+  border-radius: 50%;
+  background-color: #000 !important;
+  color: white !important;
+  padding: 10px;
+  transition: all 0.3s ease-in;
+}
+/*****? End  Works Section *****/
+
+/***** Start Testimonials Section *****/
+.clients {
+  background-color: #f7f7f7;
+}
+.clients h6 {
+  font-family: Montserrat-Bold;
+}
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border: 0.1px solid #d6d6d6;
+  border-radius: 50%;
+  margin: 0 10px;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+/*~ Hover effect */
+.carousel-indicators [data-bs-target]:hover {
+  background-color: #869791;
+  opacity: 1;
+}
+/*~ End Hover effect */
+
+.carousel-indicators .active {
+  background-color: #869791;
+  opacity: 1;
+}
+.counter-box i {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.counter-box h3 {
+  padding-top: 10px;
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 5px;
+  font-family: Montserrat-ExtraBold;
+}
+.counter-box p {
+  font-size: 18px;
+  color: #888 !important;
+  margin: 0;
+  font-family: Poppins-SemiBold;
+}
+/***** End Testimonials Section *****/
+
+/*****~ Start Team Section *****/
+
+.team .card .team-image {
+  overflow: hidden;
+}
+.team .card .team-image img {
+  transition: transform 0.5s;
+}
+.team .card .team-icons {
+  position: absolute;
+  top: 2%;
+  left: 2%;
+  width: 96%;
+  height: 96%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotateY(0.25turn);
+  transition: all 0.5s;
+}
+
+/**************? Hover Section *************** */
+.team .card:hover .team-icons {
+  transform: rotateY(1turn);
+  background-color: rgba(255, 255, 255, 0.95);
+}
+.team .card:hover img {
+  transform: scale(1.25);
+}
+.team .card .team-icons i:hover {
+  background-color: white !important;
+  color: #000 !important;
+  transition: all 0.3s ease-in;
+  border-radius: 50%;
+  border: 1px solid #000;
+}
+/**************? End Hover ****************/
+
+/*****~ End Team Section *****/
+
+/*****? Start contact Section *****/
+.contact-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #f4f4f4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.contact-icon i {
+  color: #000;
+  font-size: 32px;
+}
+.contact .contact-card p {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 30px;
+}
+.form-control:focus {
+  box-shadow: none;
+  background-color: #f5f5f5;
+  border-color: transparent;
+}
+/*~ Hover Section */
+.contact-card:hover .contact-icon {
+  background-color: black;
+  transition: all 0.3s ease-in;
+}
+.contact-card:hover i {
+  color: #fff;
+  transition: all 0.3s ease-in;
+}
+.contact .activee:hover {
+  background-color: white !important;
+  color: #000 !important;
+}
+/*~ End Hover */
+
+/*****? End contact Section *****/
+
+/*****! Start Footer Section *****/
+footer {
+  background-color: #1c1c1c;
+}
+footer p {
+  font-size: 13px;
+  word-spacing: 2px;
+}
+p {
+  line-height: 1.6;
+  margin: 0;
+  font-size: 15px;
+  color: #748182;
+}
+/****! End Footer **** */
